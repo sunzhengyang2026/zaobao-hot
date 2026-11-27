@@ -1,5 +1,6 @@
-const CACHE='brief-v3-2026-11-16-1794803506';
+const CACHE='brief-v4-2026-11-25-1795789858';
 const ASSETS=['./index.html','./manifest.webmanifest',
+  "./issue-2026-11-25.html",
   "./issue-2026-11-16.html",
   "./issue-2026-11-14-pm.html",
   "./issue-2026-11-14.html"];
