@@ -1,12 +1,12 @@
-const CACHE='brief-v12-2026-12-10-1796913323';
+const CACHE='brief-v13-2026-12-16-1797431720';
 const ASSETS=['./index.html','./manifest.webmanifest',
+  "./issue-2026-12-16.html",
   "./issue-2026-12-10.html",
   "./issue-2026-12-09.html",
   "./issue-2026-12-08.html",
   "./issue-2026-12-07.html",
   "./issue-2026-11-30.html",
-  "./issue-2026-11-29.html",
-  "./issue-2026-11-28.html"];
+  "./issue-2026-11-29.html"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
